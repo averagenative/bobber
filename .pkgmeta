@@ -1,0 +1,11 @@
+# Tells CurseForge's automatic packager how to build Bobber from a pushed tag.
+# Files that start with a dot are left out automatically.
+package-as: Bobber
+
+manual-changelog: CHANGELOG.md
+
+ignore:
+    - Makefile
+    - README.md
+    - media
+    - tools

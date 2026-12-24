@@ -136,10 +136,21 @@ make hooks
 
 - `make check` runs the static checks (`tools/check.lua`) and a smoke test (`tools/smoke.lua`). The smoke test loads Bobber in a fake game environment, plays a fishing session, and checks the results.
 - `make install` copies the addon into the Forever `AddOns` folder. Set `WOW_ADDONS` to install somewhere else.
-- `make package` builds `dist/Bobber-<version>.zip` for CurseForge.
+- `make package` builds `dist/Bobber-<version>.zip`, for testing or a manual upload.
 - `make hooks` runs `make check` before every `git push`.
 
-To release a version, update `## Version:` in `Bobber.toc`, add a matching `## <version>` entry to `CHANGELOG.md`, run `make package`, and upload the zip.
+To release a version:
+
+1. Update `## Version:` in `Bobber.toc`, and add a matching `## <version>` entry to `CHANGELOG.md`.
+2. Commit the changes.
+3. Tag the commit with the version, and push both:
+
+   ```
+   git tag -a <version> -m "Bobber <version>"
+   git push origin main <version>
+   ```
+
+CurseForge builds and uploads the release when it sees the new tag. A tag that contains `alpha` or `beta` gets that release type. `.pkgmeta` lists the files to leave out of the package, so add any new development-only files there.
 
 ## Credits
 
