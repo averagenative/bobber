@@ -1,6 +1,10 @@
 # Bobber
 
+<img src="media/bobber-logo.png" alt="Bobber logo: a red and white fishing bobber floating in teal water" width="160">
+
 Bobber is a fishing helper for World of Warcraft: Forever. Double right-click the water to cast, right-click anywhere to hook and loot, and hear every splash. Swap between your pole and weapons in one click, and see what you've caught in a window that moves where you want it.
+
+![The Bobber window, with fishing skill, lure timer, gear slots, cast bar, and the session's catches](media/bobber-window.png)
 
 ## Features
 

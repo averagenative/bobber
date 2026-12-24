@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Bobber logo">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b2233"/><stop offset="1" stop-color="#1f6478"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b9aa8"/><stop offset="1" stop-color="#0a2a3c"/>
+    </linearGradient>
+    <radialGradient id="red" cx="0.34" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#ff7a5c"/><stop offset="0.45" stop-color="#e2382f"/><stop offset="1" stop-color="#8e1420"/>
+    </radialGradient>
+    <radialGradient id="white" cx="0.34" cy="0.2" r="0.95">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#e9eef0"/><stop offset="1" stop-color="#93aab5"/>
+    </radialGradient>
+    <clipPath id="ball"><circle r="124"/></clipPath>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <!-- water behind the bobber -->
+  <path d="M0 318 Q64 294 128 318 T256 318 T384 318 T512 318 V512 H0Z" fill="#23808f"/>
+
+  <!-- fishing line -->
+  <path d="M309 62 Q372 18 470 -8" fill="none" stroke="#d8eef2" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- bobber -->
+  <g transform="translate(256 252) rotate(16)">
+    <rect x="-13" y="-196" width="26" height="90" rx="11" fill="#f2c14e" stroke="#0a1c28" stroke-width="10"/>
+    <g clip-path="url(#ball)">
+      <rect x="-130" y="-130" width="260" height="260" fill="url(#white)"/>
+      <path d="M-130 -130H130V8Q0 44 -130 8Z" fill="url(#red)"/>
+      <path d="M-130 8Q0 44 130 8" fill="none" stroke="#0a1c28" stroke-width="14"/>
+    </g>
+    <circle r="124" fill="none" stroke="#0a1c28" stroke-width="12"/>
+    <ellipse cx="-50" cy="-62" rx="31" ry="18" transform="rotate(-42 -50 -62)" fill="#fff" opacity="0.8"/>
+  </g>
+
+  <!-- water in front of the bobber -->
+  <path d="M0 352 Q64 326 128 352 T256 352 T384 352 T512 352 V512 H0Z" fill="url(#sea)"/>
+  <path d="M0 352 Q64 326 128 352 T256 352 T384 352 T512 352" fill="none" stroke="#a5ecec" stroke-width="9"/>
+  <g fill="none" stroke="#a5ecec" stroke-linecap="round" stroke-width="9">
+    <path d="M142 408Q256 444 370 408" opacity="0.65"/>
+    <path d="M188 452Q256 472 324 452" opacity="0.35"/>
+  </g>
+
+  <!-- splash -->
+  <g fill="#c9f6f4">
+    <path d="M94 226C112 250 118 260 112 273A18 18 0 0 1 79 263C79 250 88 243 94 226Z"/>
+    <path d="M422 218C404 242 398 252 404 265A18 18 0 0 0 437 255C437 242 428 235 422 218Z"/>
+    <circle cx="62" cy="298" r="9"/><circle cx="453" cy="294" r="9"/>
+  </g>
+</svg>
